@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика · Курьер по клеткам</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="setup.js"></script>
+  <script defer src="../examples/game.js"></script>
+</head>
+<body>
+<main>
+  <h1>Практика · Курьер по клеткам</h1>
+  <p>Открой файл <code>setup.js</code>. Расположи курьера и два прицепа вертикально в столбце 3. Курьер остаётся в строке 2, а прицепы находятся над ним в соседних клетках. Задай начальное направление вниз.</p>
+  <p>Сохрани файл и обнови страницу. Сделай один шаг. Сравни новый рисунок с тем, что ожидал. Затем нажми «Сброс».</p>
+  <section aria-labelledby="field-title">
+    <h2 id="field-title">Игровое поле</h2>
+    <canvas id="game-canvas" width="320" height="240" tabindex="0" aria-label="Поле курьера. Стрелки выбирают направление, кнопку «Шаг» нажмите отдельно." aria-describedby="game-status">Ваш браузер не поддерживает холст.</canvas>
+    <p>Выбери направление кнопкой или стрелкой на выделенном поле. Для движения нажми «Шаг».</p>
+    <div class="controls" aria-label="Направление">
+      <button type="button" data-direction="0,-1" aria-pressed="false">Вверх</button>
+      <button type="button" data-direction="-1,0" aria-pressed="false">Влево</button>
+      <button type="button" data-direction="1,0" aria-pressed="false">Вправо</button>
+      <button type="button" data-direction="0,1" aria-pressed="false">Вниз</button>
+    </div>
+    <div class="controls">
+      <button id="game-step" type="button">Шаг</button>
+      <button id="game-reset" type="button">Сброс</button>
+    </div>
+    <output id="game-status" aria-live="polite"></output>
+    <p>Синий квадрат с белой отметкой — курьер, оранжевые квадраты — прицепы, зелёный круг — место доставки.</p>
+  </section>
+  <p><a href="../examples/index.html">Посмотреть исходный пример</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Параллакс — KidKod</title>
+  <link rel="stylesheet" href="../student.css">
+  <script src="parallax.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="index.html">← Все примеры</a>
+    <header class="intro">
+      <p class="eyebrow">03 / Параллакс</p>
+      <h1>Слои и глубина</h1>
+      <p class="lead">Прокрути страницу и посмотри, как декоративные слои движутся с разной скоростью.</p>
+      <ol class="steps"><li>Прокрути страницу.</li><li>Сравни движение слоёв.</li><li>Разные скорости создают глубину.</li></ol>
+    </header>
+    <div class="scene" aria-hidden="true">
+      <div class="scene-layer scene-sun" data-speed="0.08"></div>
+      <div class="scene-layer scene-hill scene-hill-back" data-speed="-0.1"></div>
+      <div class="scene-layer scene-hill scene-hill-front" data-speed="0.2"></div>
+      <div class="scene-label">Мир состоит<br>из слоёв.</div>
+    </div>
+    <section class="afterword"><h2>Одна прокрутка — разные скорости</h2><p>Каждый слой получает свой множитель. Чем больше модуль множителя, тем заметнее смещение. Знак задаёт направление.</p></section>
+  </main>
+</body>
+</html>

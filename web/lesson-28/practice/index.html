@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Практика · Гонка объектов</title>
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="../examples/race.js"></script>
+  <script defer src="participants.js"></script>
+  <script defer src="../examples/race-ui.js"></script>
+</head>
+<body>
+<main>
+  <h1>Добавь участника гонки</h1>
+  <p>Открой <code>practice/participants.js</code> в редакторе. Создай третий объект <code>Boat</code> с именем «Искра» и шагом 4, добавь его в массив. Сохрани файл и обнови страницу.</p>
+  <ol>
+    <li>Сделай один шаг. Участники окажутся на отметках 2, 3 и 4.</li>
+    <li>Запусти и останови гонку до финиша. Убедись, что победитель не объявлен.</li>
+    <li>Продолжи гонку и проверь победителя. Сбрось её и начни снова.</li>
+  </ol>
+  <section aria-labelledby="race-title">
+    <h2 id="race-title">Дорожка</h2>
+    <div id="race"></div>
+    <div class="controls">
+      <button id="race-step" type="button">Шаг</button>
+      <button id="race-start" type="button">Старт</button>
+      <button id="race-stop" type="button">Стоп</button>
+      <button id="race-reset" type="button">Сброс</button>
+    </div>
+    <output id="race-result" aria-live="polite">Готовы к старту.</output>
+  </section>
+  <p><a href="../examples/race.html">Посмотреть пример гонки</a></p>
+</main>
+</body>
+</html>

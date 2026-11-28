@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Пример выбора локальной иллюстрации через picture.">
+  <link rel="icon" href="data:,">
+  <title>Иллюстрации для разных экранов · Ника</title>
+  <link rel="stylesheet" href="picture.css">
+</head>
+<body>
+  <main>
+    <h1>Городской сад</h1>
+    <p>В Network включите Disable cache, задайте 360, 600 или 768 CSS px и перезагрузите страницу. В фильтре Img найдите загруженный PNG.</p>
+    <picture>
+      <source media="(max-width: 360px)" srcset="../assets/garden-360.png">
+      <source media="(max-width: 600px)" srcset="../assets/garden-640.png">
+      <img src="../assets/garden-960.png"
+           alt="Извилистая дорожка среди деревьев" width="960" height="480">
+    </picture>
+  </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Горизонтальная галерея — KidKod</title>
+  <link rel="stylesheet" href="../student.css">
+  <script src="horizontal.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="index.html">← Все примеры</a>
+    <header class="intro">
+      <p class="eyebrow">02 / Галерея</p>
+      <h1>Движение вбок</h1>
+      <p class="lead">Листай галерею кнопками, жестом или стрелками клавиатуры. Остальная страница прокручивается как обычно.</p>
+      <ol class="steps"><li>Выбери галерею.</li><li>Передвинь её в сторону.</li><li>Продолжай читать страницу вниз.</li></ol>
+    </header>
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-heading"><div><p class="eyebrow">Коллекция / 01—04</p><h2 id="gallery-title">Места для идей</h2></div><div class="controls" hidden><button type="button" data-direction="-1" aria-label="Назад по галерее">←</button><button type="button" data-direction="1" aria-label="Вперёд по галерее">→</button></div></div>
+      <div id="gallery" class="gallery" tabindex="0" role="region" aria-label="Галерея мест для идей">
+        <article class="gallery-card"><span>01</span><h3>Лес</h3><p>Найди новые формы.</p></article>
+        <article class="gallery-card"><span>02</span><h3>Город</h3><p>Заметь линии и ритм.</p></article>
+        <article class="gallery-card"><span>03</span><h3>Море</h3><p>Посмотри на движение.</p></article>
+        <article class="gallery-card"><span>04</span><h3>Космос</h3><p>Представь новые миры.</p></article>
+      </div>
+      <p class="hint">Выбери область галереи и нажми стрелку вправо или влево.</p>
+    </section>
+    <section class="afterword"><h2>А что дальше?</h2><p>Галерея двигается сама по себе, а страница продолжает обычную вертикальную прокрутку.</p></section>
+  </main>
+</body>
+</html>

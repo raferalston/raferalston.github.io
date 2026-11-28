@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика · Макет портфолио</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="../examples/design.js"></script>
+  <script defer src="setup.js"></script>
+  <script defer src="../examples/preview.js"></script>
+</head>
+<body>
+<main>
+  <h1>Практика · Макет портфолио</h1>
+  <p>Открой файл <code>setup.js</code>. Замени заголовок на свой короткий текст в две строки и выбери другой акцентный цвет, например #DCCBFA. Сохрани файл, обнови страницу и проверь все три размера.</p>
+  <p>Для работы с фигурами открой <a href="../examples/portfolio-mockup.pptx">редактируемый макет PPTX</a>.</p>
+  <section aria-labelledby="preview-title">
+    <h2 id="preview-title">Проверка макета</h2>
+    <div class="controls" aria-label="Размер экрана">
+      <button type="button" data-frame="desktop" aria-pressed="false">Компьютер</button>
+      <button type="button" data-frame="tablet" aria-pressed="false">Планшет</button>
+      <button type="button" data-frame="phone" aria-pressed="false">Телефон</button>
+      <button type="button" id="mockup-wireframe" aria-pressed="false">Эскиз</button>
+    </div>
+    <output id="mockup-status" aria-live="polite"></output>
+    <div class="preview-window"><div id="mockup-board" class="mockup-board" aria-label="Макет страницы"></div></div>
+  </section>
+  <p><a href="../examples/index.html">Посмотреть исходный макет</a></p>
+</main>
+</body>
+</html>

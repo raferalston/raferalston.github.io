@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Фон и SVG · KidKod</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="demo.js" defer>
+    </script>
+  </head>
+  <body>
+    <header>
+      <p>
+        Web · урок 13
+      </p>
+      <h1>
+        Фон, SVG и движение
+      </h1>
+      <p>
+        Прокрути всю страницу и сравни, как ведёт себя одна и та же картинка в двух секциях. При включённом уменьшении движения оба фона прокручиваются вместе с секциями.
+      </p>
+    </header>
+    <main>
+      <section class="background-demo background-demo--scroll">
+        <p>
+          <strong>scroll</strong> — фон движется вместе с секцией. Продолжай прокручивать страницу.
+        </p>
+      </section>
+      <section class="background-demo background-demo--fixed">
+        <p>
+          <strong>fixed</strong> — фон закреплён относительно окна браузера, пока секция проходит через него. Сравни движение линий с предыдущей секцией.
+        </p>
+      </section>
+      <section>
+        <h2>
+          Передвинь круг
+        </h2>
+        <p>
+          Значение <code>cx</code> задаёт горизонтальную координату центра круга в системе <code>viewBox</code>. Измени его ползунком или прямо в HTML.
+        </p>
+        <svg class="svg-example" viewBox="0 0 300 120" role="img" aria-label="Круг в прямоугольной области">
+          <circle id="editable-circle" cx="70" cy="60" r="30" fill="#e67816"/>
+        </svg>
+        <label for="circle-cx">
+          Координата cx: <output id="cx-value" for="circle-cx">70</output>
+        </label>
+        <input id="circle-cx" type="range" min="30" max="270" value="70">
+      </section>
+      <section>
+        <h2>
+          Кораблик между волнами
+        </h2>
+        <p>
+          Кораблик собран из простых фигур. По желанию запусти покачивание; его можно остановить.
+        </p>
+        <svg class="svg-example" viewBox="0 0 300 160" role="img" aria-label="Парусник на волнах">
+          <rect width="300" height="160" fill="#c4eaf1"/>
+          <path d="M0 113 Q38 96 75 113 T150 113 T225 113 T300 113 V160 H0Z" fill="#75bfd0"/>
+          <g class="boat">
+            <path d="M85 105 H215 L195 130 H105Z" fill="#784936"/>
+            <rect x="148" y="38" width="5" height="67" fill="#573728"/>
+            <polygon points="143,43 100,98 143,98" fill="#fff8df"/>
+            <polygon points="157,52 157,98 197,98" fill="#ffdc84"/>
+          </g>
+          <path d="M0 133 Q38 116 75 133 T150 133 T225 133 T300 133 V160 H0Z" fill="#17647e"/>
+        </svg>
+        <p>
+          <button id="motion-toggle" type="button" aria-pressed="false">Запустить анимацию</button>
+        </p>
+        <p id="motion-status" role="status">
+          Анимация остановлена.
+        </p>
+      </section>
+      <section>
+        <h2>
+          Попробуй сам
+        </h2>
+        <p>
+          <a href="../homework.html">Открыть самостоятельную работу</a>
+        </p>
+      </section>
+    </main>
+    <footer>
+      Все примеры работают без подключения к интернету.
+    </footer>
+  </body>
+</html>

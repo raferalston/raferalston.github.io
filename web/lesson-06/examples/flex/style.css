@@ -1,0 +1,13 @@
+.container {
+  width: 600px;
+  min-height: 200px;
+  background-color: aliceblue;
+}
+
+.item {
+  box-sizing: border-box;
+  width: 100px;
+  margin: 0;
+  padding: 8px;
+  border: 2px solid green;
+}

@@ -1,0 +1,26 @@
+.treasure-map {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.35rem;
+  width: min(100%, 26rem);
+}
+
+.treasure-map button {
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: 0.25rem;
+}
+
+.treasure-map button:focus-visible {
+  outline: 3px solid #193457;
+  outline-offset: 2px;
+}
+
+#game-message {
+  min-height: 2.5em;
+}
+
+#pirate-track {
+  inline-size: min(100%, 26rem);
+  accent-color: #206bea;
+}

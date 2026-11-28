@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web 10 · Пять задач по селекторам</title>
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+  <main>
+    <h1>Пять задач по селекторам</h1>
+    <p>Скачай со стенда или скопируй из папки <code>examples</code> три файла: <code>extra.html</code>, <code>extra.css</code> и <code>extra-results.html</code>. Сохрани их рядом в одной папке. Открой <code>extra.html</code> в браузере. Добавляй правила в конец <code>extra.css</code>, сохраняй и обновляй страницу после каждого изменения.</p>
+
+    <ul>
+      <li><a href="extra.html" download>Скачать extra.html</a></li>
+      <li><a href="extra.css" download>Скачать extra.css</a></li>
+      <li><a href="extra-results.html" download>Скачать extra-results.html</a></li>
+    </ul>
+
+    <section id="task-1" aria-labelledby="search-heading">
+      <h2 id="search-heading">1. Кнопка с огоньком</h2>
+      <p>У кнопки «Поиск» нарисуй огонёк перед текстом через <code>::before</code>. Введи «макет» и нажми кнопку или Enter. В адресной строке после перехода на локальную страницу появится параметр <code>q</code>. Символы запроса браузер может закодировать.</p>
+      <form id="search-form" action="extra-results.html" method="get">
+        <label for="search-query">Что ищем?</label>
+        <input id="search-query" name="q" type="search">
+        <button class="search-button" type="submit">Поиск</button>
+      </form>
+    </section>
+
+    <section id="task-2" aria-labelledby="lift-heading">
+      <h2 id="lift-heading">2. Форма поднимается</h2>
+      <p>Приподними форму <code>.lift-form</code> и добавь ей ступенчатую тень. Проверь эффект при наведении и когда фокус клавиатуры находится на любом поле или кнопке внутри формы. Уведи указатель за границы формы и переведи фокус за её пределы. Форма должна вернуться на место.</p>
+      <form class="lift-form" action="extra-results.html" method="get">
+        <label for="project-name">Название проекта</label>
+        <input id="project-name" name="project" type="text">
+        <label for="project-topic">Тема</label>
+        <input id="project-topic" name="topic" type="text">
+        <button type="submit">Отправить пример</button>
+      </form>
+    </section>
+
+    <section id="task-3" aria-labelledby="table-heading">
+      <h2 id="table-heading">3. Таблица-зебра</h2>
+      <p>Сделай чётные строки в <code>tbody</code> серыми (<code>#eeeeee</code>). При наведении строка с данными должна стать жёлтой, даже если она была серой. Заголовки находятся в <code>thead</code>.</p>
+      <table>
+        <caption>Занятия мастерской</caption>
+        <thead>
+          <tr>
+            <th scope="col">День</th>
+            <th scope="col">Тема</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Понедельник</td>
+            <td>Макет</td>
+          </tr>
+          <tr>
+            <td>Среда</td>
+            <td>Цвета</td>
+          </tr>
+          <tr>
+            <td>Пятница</td>
+            <td>Ссылки</td>
+          </tr>
+          <tr>
+            <td>Суббота</td>
+            <td>Проверка сайта</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="task-4" aria-labelledby="required-heading">
+      <h2 id="required-heading">4. Отметь обязательные поля</h2>
+      <p>Добавь красную звёздочку после подписей с классом <code>.required</code> через <code>::after</code>. Подпись «Комментарий» должна остаться без звёздочки.</p>
+      <form id="details-form" action="extra-results.html" method="get">
+        <p>Имя и почта обязательны. Используй вымышленные данные, например «Мира» и <code>mira@example.test</code>.</p>
+        <label class="required" for="member-name">Имя</label>
+        <input id="member-name" name="name" type="text" required>
+        <label class="required" for="member-email">Почта</label>
+        <input id="member-email" name="email" type="email" required>
+        <label for="member-comment">Комментарий</label>
+        <input id="member-comment" name="comment" type="text">
+        <button type="submit">Проверить поля</button>
+      </form>
+    </section>
+
+    <section id="task-5" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">5. Укажи, где фокус</h2>
+      <p>С помощью <code>input:focus</code> нарисуй заметную рамку цвета <code>#6d4aff</code>. Проверь её на поле ниже при щелчке и при переходе клавишей Tab. Когда фокус уходит, рамка тоже должна исчезнуть.</p>
+      <label for="focus-demo">Название будущего сайта</label>
+      <input id="focus-demo" type="text">
+    </section>
+  </main>
+</body>
+</html>

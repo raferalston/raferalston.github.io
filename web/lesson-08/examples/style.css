@@ -1,0 +1,137 @@
+:root {
+  color: #182848;
+  background: #f2f6fc;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin-top: 0;
+  line-height: 1.16;
+}
+
+a {
+  color: #154aa8;
+}
+
+.controls {
+  display: grid;
+  gap: 6px;
+  max-width: 500px;
+  margin: 16px 0;
+}
+
+.controls label {
+  font-weight: bold;
+}
+
+.controls select,
+.controls input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  font: inherit;
+}
+
+.controls select {
+  padding: 6px;
+}
+
+.stage {
+  overflow-x: auto;
+}
+
+.cards {
+  box-sizing: border-box;
+  width: min(var(--lab-width, 720px), 100%);
+  display: flex;
+  gap: 16px;
+  border: 2px solid #2b5893;
+  background: #fff;
+}
+
+.card {
+  box-sizing: border-box;
+  flex: 0 1 200px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  background: #dbe8ff;
+}
+
+.card--second {
+  background: #d7f3e1;
+}
+
+.card--third {
+  background: #ffe8c7;
+}
+
+.card h2 {
+  margin: 0 0 4px;
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+.card p {
+  margin: 0;
+}
+
+.cards[data-mode="no-gap"] {
+  gap: 0;
+}
+
+.cards[data-mode="shrink-off"] .card {
+  flex-shrink: 0;
+}
+
+.cards[data-mode="grow"] .card {
+  flex-grow: 1;
+}
+
+.cards[data-mode="basis-auto"] .card {
+  flex: 1 1 auto;
+}
+
+.cards[data-mode="basis-zero"] .card {
+  flex: 1 1 0;
+}
+
+.long-word {
+  display: none;
+}
+
+.cards:is([data-mode="auto-min"], [data-mode="safe-min"]) .long-word {
+  display: block;
+}
+
+.cards[data-mode="auto-min"] .card {
+  min-width: auto;
+  overflow-wrap: normal;
+}
+
+.cards[data-mode="wrap"] {
+  flex-wrap: wrap;
+}
+
+.cards[data-mode="wrap"] .card {
+  flex: 1 1 200px;
+}
+
+.cards:is([data-mode="align-all"], [data-mode="align-one"]) {
+  align-items: center;
+}
+
+.cards[data-mode="align-one"] .card--first {
+  align-self: flex-end;
+}

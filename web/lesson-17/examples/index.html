@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Космическая станция — Web 17</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../assets/lesson.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="Материалы урока">
+        <a href="first.html">Первый запуск</a>
+        <a href="cats.html">Коты в консоли</a>
+        <a href="../homework.html">Задания</a>
+      </nav>
+      <p class="eyebrow">Лаборатория Web 17</p>
+      <h1>Космическая станция</h1>
+      <section aria-labelledby="signal">
+        <h2 id="signal">Проверка связи</h2>
+        <button type="button" id="send">Отправить сигнал</button>
+        <p class="status" id="message" role="status">Станция на связи.</p>
+      </section>
+      <section aria-labelledby="console-steps">
+        <h2 id="console-steps">Что появится в консоли</h2>
+        <ol>
+          <li>Открой инструменты разработчика в Chromium и выбери вкладку Console.</li>
+          <li>Обнови страницу. Найди сообщение «Скрипт подключён».</li>
+          <li>Нажми «Отправить сигнал». Проверь текст «Сигнал отправлен!» на странице и запись «Кнопка нажата» в консоли.</li>
+          <li>Обнови страницу ещё раз. Состояние станции вернётся к исходному.</li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>

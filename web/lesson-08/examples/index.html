@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лаборатория Flexbox · Веб-дизайн 08</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Лаборатория Flexbox</h1>
+    <p>Сузь рамку и посмотри, как ведут себя три карточки. Меняй один режим за раз.</p>
+    <div class="controls">
+      <label for="mode">Свойства карточек и контейнера</label>
+      <select id="mode">
+        <option value="start">Исходный ряд · gap 16 px</option>
+        <option value="no-gap">Ряд без промежутка · gap 0</option>
+        <option value="shrink-off">Без сжатия · flex-shrink: 0</option>
+        <option value="grow">Рост · flex-grow: 1</option>
+        <option value="basis-auto">Автобаза · flex-basis: auto</option>
+        <option value="basis-zero">Нулевая база · flex-basis: 0</option>
+        <option value="auto-min">Длинное слово · min-width: auto</option>
+        <option value="safe-min">Длинное слово · перенос</option>
+        <option value="wrap">Перенос карточек · flex-wrap: wrap</option>
+        <option value="align-all">Все по центру · align-items</option>
+        <option value="align-one">Первая у края · align-self</option>
+      </select>
+      <label for="width">Заданная ширина рамки, px</label>
+      <input id="width" type="range" min="240" max="900" step="10" value="720">
+      <output id="width-info" for="width"></output>
+    </div>
+    <div class="stage" tabindex="0" role="region" aria-label="Рамка макета" aria-describedby="stage-help">
+      <div class="cards" data-mode="start">
+        <article class="card card--first">
+          <h2>Роботы</h2>
+          <p>Собираем модель.</p>
+        </article>
+        <article class="card card--second">
+          <h2>Графика</h2>
+          <p>Рисуем пиксельного персонажа.</p>
+        </article>
+        <article class="card card--third">
+          <h2>Мастерская</h2>
+          <p>Придумываем игру из бумаги, проверяем правила и показываем её друзьям.</p>
+          <p class="long-word">supercalifragilisticexpialidocious</p>
+        </article>
+      </div>
+    </div>
+    <p id="stage-help">Рамка ограничена шириной окна. Если ряд вышел за край, прокрути область с карточками.</p>
+    <h2>Что проверить</h2>
+    <p>Для точных замеров открой окно шириной не меньше 752 px. Ориентируйся на фактическую ширину рамки под ползунком.</p>
+    <ol>
+      <li>При 720 px сравни исходный ряд и ряд без промежутка. Затем включи рост. Куда делось свободное место справа?</li>
+      <li>При 440 px переключись между исходным рядом и режимом без сжатия. Какой ряд помещается?</li>
+      <li>При 720 px сравни автоматическую и нулевую базы. Когда ширина у всех карточек одинакова?</li>
+      <li>При 240 px сравни два режима длинного слова. Где текст переносится и что происходит с рамкой?</li>
+      <li>В режиме переноса попробуй 720, 440 и 320 px. Где появляется новая строка?</li>
+      <li>При достаточной ширине сравни выравнивание всех карточек и исключение для первой. На какой оси она перемещается?</li>
+    </ol>
+    <p><a href="../homework.html">Перейти к самостоятельной практике</a></p>
+  </main>
+</body>
+</html>

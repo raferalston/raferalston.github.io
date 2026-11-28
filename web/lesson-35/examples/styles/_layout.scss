@@ -1,0 +1,42 @@
+@use 'tokens' as t;
+
+@mixin container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: t.$background; color: t.$ink; font-family: Arial, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #4774bc; outline-offset: 3px; }
+.site-header { @include container; }
+main, .site-footer { @include container; }
+.site-header {
+  height: 80px; border-bottom: 1px solid t.$edge;
+  display: flex; align-items: center; justify-content: space-between;
+  &__name { font-size: 23px; line-height: 29px; font-weight: 800; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px; max-width: 100%; }
+  a { width: 95px; font-size: 16px; line-height: 20px; font-weight: 700; text-decoration: none; }
+}
+.hero {
+  margin-top: 32px; min-height: 280px; padding: 20px 36px;
+  background: t.$ink; color: t.$paper;
+  &__eyebrow { color: t.$accent; font-size: 16px; line-height: 20px; font-weight: 700; }
+  h1 { margin-top: 8px; font-size: 56px; line-height: 62px; font-weight: 800; }
+  &__description { margin-top: 8px; font-size: 17px; line-height: 21px; }
+  &__link { display: inline-block; width: 203px; margin-top: 19px; padding: 9px 14px 10px; background: t.$accent; color: t.$ink; font-size: 17px; line-height: 21px; font-weight: 700; text-decoration: none; }
+}
+h2 { font-size: 34px; line-height: 42px; font-weight: 800; }
+.about { margin-top: 40px; height: 120px; }
+.about p { margin-top: 4px; font-size: 18px; line-height: 25px; color: t.$body; }
+.projects { margin-top: 32px; min-height: 328px; }
+.projects__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 14px;
+}
+.contact { margin-top: 32px; min-height: 136px; padding: 19px 20px 20px; background: t.$mint; }
+.contact p { margin-top: 7px; font-size: 18px; line-height: 24px; color: t.$body; }
+.site-footer { margin-top: 32px; padding: 16px 0 19px; border-top: 1px solid t.$edge; color: t.$body; font-size: 16px; line-height: 20px; font-weight: 700; }

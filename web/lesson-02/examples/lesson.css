@@ -1,0 +1,55 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #173444;
+  background: #f3f7f5;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  background: white;
+  border: 1px solid #c6dcd5;
+  border-radius: 1rem;
+}
+
+h1 { line-height: 1.15; }
+h2 { font-size: 1.25rem; }
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+label { font-weight: 700; }
+input, button { font: inherit; }
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #647e78;
+  border-radius: 0.4rem;
+}
+button {
+  justify-self: start;
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: #176551;
+  color: white;
+  cursor: pointer;
+}
+a { color: #145b4b; }
+:focus-visible { outline: 3px solid #b05c00; outline-offset: 3px; }
+.topics { padding: 0; list-style: none; }
+.topics li { padding: 0.5rem 0; border-top: 1px solid #c6dcd5; }
+.clue { color: #47645c; font-size: 0.9rem; }
+#results { margin-bottom: 2rem; overflow-wrap: anywhere; }

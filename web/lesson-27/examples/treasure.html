@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск сокровищ — Web 27</title>
+  <link rel="stylesheet" href="../student.css">
+  <link rel="stylesheet" href="treasure.css">
+  <script src="treasure.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="index.html">← К лаборатории</a>
+    <h1>Поиск сокровищ</h1>
+    <p>Клад спрятан в одной из 25 клеток. Выберите клетку и найдите его раньше пирата. Расстояние подсчитывается в клетках.</p>
+    <button id="start-game" type="button">Начать новый поиск</button>
+    <p id="pirate-progress">Пират ждёт начала игры.</p>
+    <progress id="pirate-track" max="10" value="0" aria-label="Путь пирата"></progress>
+    <p id="game-message" role="status">Начните игру, чтобы открыть карту.</p>
+    <div id="map" class="treasure-map" role="group" aria-label="Карта сокровищ"></div>
+  </main>
+</body>
+</html>

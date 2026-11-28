@@ -1,0 +1,13 @@
+h1 {
+  background-color: gold;
+}
+
+.tag {
+  width: 120px;
+  height: 40px;
+  background-color: lightskyblue;
+}
+
+.draft {
+  color: dimgray;
+}

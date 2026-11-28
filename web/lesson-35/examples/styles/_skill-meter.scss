@@ -1,0 +1,20 @@
+@use 'tokens' as t;
+
+.skill-demo {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding-block: 32px;
+}
+.skill-demo p { max-width: 46ch; }
+
+.skill-meter {
+  width: 160px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, t.$paper 58%, transparent 59%),
+    conic-gradient(#4774bc 0 70%, t.$mint 70% 100%);
+}
+.skill-meter__value { font-size: 28px; font-weight: 700; color: t.$ink; }

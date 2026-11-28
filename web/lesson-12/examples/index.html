@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лаборатория цвета · KidKod</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lab.css">
+  <script src="contrast.js" defer></script>
+</head>
+<body data-scheme="mono">
+  <header><p>Web · урок 12</p><h1>Лаборатория цвета</h1><p>Одна карточка, четыре схемы. Меняются цвета, а разметка остаётся той же.</p></header>
+  <main class="layout">
+    <section>
+      <fieldset><legend>Выбери цветовую схему</legend>
+        <label><input type="radio" name="scheme" value="mono" checked> Монохромная · 210°</label>
+        <label><input type="radio" name="scheme" value="complementary"> Комплементарная · 210° и 30°</label>
+        <label><input type="radio" name="scheme" value="analogous"> Аналоговая · 180°, 210° и 240°</label>
+        <label><input type="radio" name="scheme" value="triad"> Триадная · 90°, 210° и 330°</label>
+      </fieldset>
+      <p>Переключай варианты стрелками на клавиатуре. Тон задаёт положение на круге, а насыщенность и светлота помогают подобрать цвета для разных ролей.</p>
+
+      <h2>Один цвет, три записи</h2>
+      <ul class="swatches formats">
+        <li><span class="format-hex" aria-hidden="true"></span><code>#336699</code></li>
+        <li><span class="format-rgb" aria-hidden="true"></span><code>rgb(51 102 153)</code></li>
+        <li><span class="format-hsl" aria-hidden="true"></span><code>hsl(210 50% 40%)</code></li>
+      </ul>
+    </section>
+    <section>
+      <article class="workshop">
+        <ul class="swatches roles">
+          <li><span class="swatch-surface" aria-hidden="true"></span>Фон</li>
+          <li><span class="swatch-text" aria-hidden="true"></span>Текст</li>
+          <li><span class="swatch-action" aria-hidden="true"></span>Действие</li>
+          <li><span class="swatch-focus" aria-hidden="true"></span>Фокус</li>
+        </ul>
+        <p>Мастерская · суббота</p><h2>Создай свою страницу</h2>
+        <p>Попробуй цветовые роли на небольшом проекте.</p>
+        <a class="workshop-action" href="#details">Проверить контраст</a>
+      </article>
+      <section class="panel" id="details" tabindex="-1"><h2>Проверка контраста</h2><p>Для обычного текста и надписи действия нужно не менее 4,5:1, для индикатора фокуса рядом с фоном — не менее 3:1.</p>
+        <ul class="results" aria-live="polite"><li data-result="text"></li><li data-result="action"></li><li data-result="focus"></li></ul>
+      </section>
+    </section>
+    <section class="panel"><h2>Сравни на белом</h2>
+      <p class="sample sample-low">#b0b0b0: светлый текст</p><p data-result="low"></p>
+      <p class="sample sample-good">#595959: тёмный текст</p><p data-result="good"></p>
+      <p>Числа относятся к обычному тексту. Расчёт работает с непрозрачными HEX, rgb() и hsl() из урока.</p>
+    </section>
+    <section class="panel"><h2>Попробуй сам</h2><p>Измени CSS-переменные и исправь контраст.</p><a href="../homework.html">Открыть домашнее задание</a></section>
+  </main>
+</body>
+</html>

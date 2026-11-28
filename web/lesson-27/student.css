@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+  color: #193457;
+  background: #edf4ff;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 44rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+
+h1, h2 {
+  line-height: 1.15;
+}
+
+section, .panel {
+  background: white;
+  border: 1px solid #c7dafa;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-block: 1rem;
+}
+
+a {
+  color: #184f9e;
+}
+
+button {
+  min-block-size: 2.75rem;
+  padding: .45rem .85rem;
+  border: 1px solid #245da9;
+  border-radius: .6rem;
+  color: #193457;
+  background: #eaf2ff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:enabled:hover {
+  background: #c7dafa;
+}
+
+button:disabled {
+  color: #4b617e;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid #193457;
+  outline-offset: 3px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+#signal.is-visible {
+  background: #cce9dd;
+  border-color: #258669;
+}
+
+#signal {
+  background: #edf4ff;
+  border: 1px solid #c7dafa;
+  border-radius: .6rem;
+  padding: .55rem .85rem;
+}
+
+.practice-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 18rem;
+  gap: .45rem;
+  margin-block: 1rem;
+}
+
+.practice-map [data-result="hit"] {
+  background: #cce9dd;
+}

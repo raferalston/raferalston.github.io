@@ -1,0 +1,11 @@
+/* Измени фон открытки и его поведение при прокрутке. */
+.postcard {
+  min-height: 110vh;
+  padding: 1rem;
+  background: #dff4f7;
+}
+/* Добавь управление и анимацию кораблика по условию задания. */
+.start-boat {
+  transform-box: fill-box;
+  transform-origin: center;
+}

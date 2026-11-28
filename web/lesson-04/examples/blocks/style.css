@@ -1,0 +1,9 @@
+.top {
+  height: 50vh;
+  background-color: indigo;
+}
+
+.bottom {
+  height: 50vh;
+  background-color: seagreen;
+}

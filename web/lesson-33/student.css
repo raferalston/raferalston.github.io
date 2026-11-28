@@ -1,0 +1,23 @@
+:root {
+  color: #193457;
+  background: #edf4ff;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+body { margin: 0; }
+main { max-width: 78rem; margin-inline: auto; padding: clamp(1rem, 4vw, 2.5rem); }
+h1, h2 { line-height: 1.2; }
+a { color: #184f9e; }
+code { overflow-wrap: anywhere; }
+section { background: #fff; border: 1px solid #c7dafa; border-radius: 1rem; padding: 1rem; margin-block: 1rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+button { min-height: 2.75rem; padding: .45rem .85rem; border: 1px solid #245da9; border-radius: .6rem; color: #193457; background: #eaf2ff; font: inherit; cursor: pointer; }
+button:hover { background: #c7dafa; }
+button[aria-pressed="true"] { color: #fff; background: #245da9; }
+:focus-visible { outline: 3px solid #193457; outline-offset: 3px; }
+output { display: block; font-weight: 600; }
+.preview-window { overflow: hidden; width: 100%; }
+.mockup-board { position: relative; transform-origin: top left; overflow: hidden; }
+.mockup-shape { position: absolute; box-sizing: border-box; overflow: hidden; }
+.mockup-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.mockup-region { display: flex; align-items: center; justify-content: center; border: 2px solid #416159; background: #e7eeea; color: #152d25; font-weight: 700; }

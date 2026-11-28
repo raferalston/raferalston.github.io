@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+}
+
+div {
+  width: 200px;
+}
+
+.first {
+  height: 100px;
+  background-color: crimson;
+}
+
+.second {
+  height: 150px;
+  background-color: yellowgreen;
+}
+
+.third {
+  height: 100px;
+  background-color: darkcyan;
+}

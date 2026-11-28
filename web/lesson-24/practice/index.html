@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <title>Практика · Web 24</title>
+</head>
+<body>
+<nav aria-label="Материалы урока">
+  <span class="navbar-brand">Практика DOM</span>
+  <a href="../examples/index.html">Примеры</a>
+</nav>
+<main>
+  <h1>Обнови список</h1>
+  <p>Распакуй ученический ZIP в папку и сохрани его структуру. Открой
+    <code>practice/dom.html</code> в браузере, а <code>practice/dom.js</code> в редакторе.
+    Работай с локальной копией. После каждого шага сохраняй <code>dom.js</code> и обновляй вкладку.</p>
+  <p><a href="dom.html">Открыть dom.html</a></p>
+  <ol>
+    <li>Поставь заголовок вкладки «DOM · Мой список». В панели <code>#navbar</code>
+      замени текст <code>.navbar-brand</code> на «Мой список».</li>
+    <li>Замени текст второго пункта на «Готово». Сохрани остальные подписи и все четыре элемента.</li>
+    <li>Выбери две группы внутри <code>#items</code> через <code>querySelectorAll</code>:
+      <code>li:nth-child(odd)</code> и <code>li:nth-child(even)</code>.
+      Пройди циклом по каждой группе. Поставь фоны <code>#f4f4f4</code> на позиции 1 и 3
+      и <code>#ccc</code> на позиции 2 и 4.</li>
+  </ol>
+  <p>Проверь вкладку, подпись панели, текст четырёх строк и их фоны после перезагрузки.
+    Если результат отличается, открой Console для ошибок и Elements для проверки селекторов.</p>
+  <h2>Что сохранить для Web 25</h2>
+  <p>Сохрани всю распакованную папку с правками в <code>dom.js</code>. Оставь форму, подпись <code>.navbar-brand</code>, ID <code>navbar</code>,
+    <code>main</code>, <code>items</code>, <code>button</code> и класс
+    <code>list-group-item</code>. Сохрани исходную структуру папок и файлов. Форма и кнопка понадобятся для событий на Web 25.</p>
+</main>
+</body>
+</html>

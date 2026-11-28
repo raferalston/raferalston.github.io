@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Макет страницы клуба</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1rem; font-family: Arial, sans-serif; color: #172a42; }
+    main { max-width: 48rem; margin: auto; }
+    .mock-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1rem; border: 2px solid #172a42; }
+    .mock-section { display: grid; place-items: center; min-height: 10rem; padding: 1rem; text-align: center; border: 2px solid #172a42; border-top: 0; }
+    .mock-section p { margin: 0.4rem; }
+    .mock-link { display: inline-block; border: 2px solid #172a42; padding: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Макет страницы клуба</h1>
+    <p>Сначала рассмотрите расположение блоков, затем откройте <a href="index.html">готовую страницу</a>.</p>
+    <div class="mock-header">
+      <strong>Название клуба</strong>
+      <span>Главная · Вопросы · О клубе</span>
+    </div>
+    <div class="mock-section">
+      <div><p>Раздел «Главная»</p><span class="mock-link">Ссылка на страницу</span></div>
+    </div>
+    <div class="mock-section">
+      <div><p>Раздел «Вопросы»</p><span class="mock-link">Ссылка на страницу</span></div>
+    </div>
+    <div class="mock-section">
+      <div><p>Раздел «О клубе»</p><span class="mock-link">Ссылка на страницу</span></div>
+    </div>
+  </main>
+</body>
+</html>

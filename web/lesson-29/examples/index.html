@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas · Рисуем фигуры</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="shapes.js"></script>
+</head>
+<body>
+<main>
+  <h1>Рисуем на холсте</h1>
+  <p>Холст имеет ширину 320 и высоту 180 внутренних единиц. Начало координат в левом верхнем углу.</p>
+  <section aria-labelledby="shape-title">
+    <h2 id="shape-title">Фигуры и текст</h2>
+    <canvas id="shapes" width="320" height="180" aria-label="Холст с фигурами">Ваш браузер не поддерживает холст.</canvas>
+    <div class="controls">
+      <button id="draw-shapes" type="button">Нарисовать</button>
+      <button id="clear-shapes" type="button">Очистить</button>
+    </div>
+    <output id="shape-status" aria-live="polite">Холст пуст.</output>
+    <p>Синий прямоугольник начинается в точке (40, 50). Его размер 70 × 45.</p>
+  </section>
+  <p><a href="motion.html">Перейти к движению</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мастерская мороженого · CSS Grid</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="layout-areas.css">
+</head>
+<body>
+  <div class="page" id="top">
+    <nav class="switcher" aria-label="Способ размещения">
+      <span>Одна страница — два способа:</span>
+      <a href="index.html">По линиям</a>
+      <a href="areas.html" aria-current="page">По областям</a>
+    </nav>
+
+    <main class="workshop">
+      <header class="intro">
+        <p class="eyebrow">Мастерская мороженого</p>
+        <h1>Собери свой вкус лета</h1>
+        <p>Выбери основу, добавь любимые ягоды и придумай название своему мороженому.</p>
+        <a class="button" href="#flavors">Выбрать вкус <span aria-hidden="true">→</span></a>
+      </header>
+
+      <nav class="menu" aria-label="Разделы мастерской">
+        <a href="#flavors">Вкусы</a>
+        <a href="#ingredients">Ингредиенты</a>
+      </nav>
+
+      <section class="feature" aria-labelledby="feature-title">
+        <div class="ice-cream" aria-hidden="true">
+          <span class="scoop scoop-top"></span>
+          <span class="scoop scoop-left"></span>
+          <span class="scoop scoop-right"></span>
+          <span class="cone"></span>
+        </div>
+        <div>
+          <p class="eyebrow">Идея мастерской</p>
+          <h2 id="feature-title">Три шарика радости</h2>
+          <p>Смешивай цвета и вкусы — каждый рожок получится особенным.</p>
+        </div>
+      </section>
+
+      <section class="flavor" id="flavors" tabindex="-1" aria-labelledby="flavors-title">
+        <p class="eyebrow">Шаг 01</p>
+        <h2 id="flavors-title">Выбери вкус</h2>
+        <p>Клубника, ваниль или мята? А может, все сразу!</p>
+      </section>
+
+      <section class="ingredients" id="ingredients" tabindex="-1" aria-labelledby="ingredients-title">
+        <p class="eyebrow">Шаг 02</p>
+        <h2 id="ingredients-title">Добавь детали</h2>
+        <p>Ягоды, орешки и шоколадная крошка украсят десерт.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Твоя идея — твой рецепт!</p>
+        <a href="#top" aria-label="Вернуться к началу страницы">Наверх ↑</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

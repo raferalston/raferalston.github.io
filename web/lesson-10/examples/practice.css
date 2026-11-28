@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #eef3fc;
+  color: #193457;
+  font: 1.05rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: clamp(0rem, 4vw, 2rem) auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  background-color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+a {
+  color: #154b91;
+}
+
+section {
+  margin-top: 1.5rem;
+}
+
+.practice-action {
+  display: inline-block;
+  padding: 0.6rem 0.85rem;
+  border: 2px solid currentColor;
+  border-radius: 0.45rem;
+  font-weight: 700;
+}
+
+li + li {
+  margin-top: 0.4rem;
+}
+
+code {
+  overflow-wrap: anywhere;
+}
+
+/* Добавь правила с псевдоклассами и псевдоэлементом ниже. */

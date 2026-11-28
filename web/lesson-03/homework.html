@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Домашнее задание — стили для веба</title>
+</head>
+<body>
+  <h1>Домашнее задание: оформляем страницу</h1>
+  <ol>
+    <li>Сохрани в одной папке <a href="examples/index.html" download>index.html</a> и <a href="examples/style.css" download>style.css</a>. Если преподаватель уже выдал папку <code>examples</code>, скопируй её целиком. Открой обе копии в редакторе, а <code>index.html</code> — ещё и в браузере.</li>
+    <li>Проверь подключение: в <code>style.css</code> поменяй цвет <code>h1</code>, сохрани файл и обнови вкладку. Если цвет не изменился, сверь <code>href</code> в теге <code>link</code> с именем файла.</li>
+    <li>Измени название вкладки и заголовок на свою вымышленную тему. Добавь второй абзац. Личные данные не нужны.</li>
+    <li>Оформи текст: задай для <code>h1</code> и <code>p</code> размер в <code>rem</code>, насыщенность <code>font-weight</code>, шрифт <code>font-family</code> с запасным семейством <code>serif</code> или <code>sans-serif</code> и цвет в формате <code>#rrggbb</code> или <code>rgb()</code>.</li>
+    <li>Оформи коробку заголовка: <code>padding</code>, <code>border</code>, <code>background-color</code> и <code>margin</code>. Найди в инструментах разработчика на вкладке Computed схему коробки и сверь размеры.</li>
+    <li>Выдели слово в абзаце через <code>mark</code> и задай ему <code>padding</code> и фон. Сузь окно, чтобы абзац занял несколько строк, и посмотри, где окажется фон выделения.</li>
+    <li>Опыт с каскадом: в конце <code>style.css</code> добавь второе правило <code>h1</code> с другим <code>color</code>. Какой цвет победил? Перенеси это правило в начало файла и сравни.</li>
+  </ol>
+  <h2>Короткая проверка</h2>
+  <p>Открой этот HTML-файл в текстовом редакторе и впиши ответы после вопросов. Сохрани свою копию файла.</p>
+  <ol>
+    <li>Повторение урока 2: что указывает атрибут <code>action</code> у тега <code>form</code>? Ответ: ...</li>
+    <li>Есть ли у браузера свои стили по умолчанию? Где их увидеть? Ответ: ...</li>
+    <li>Какой строкой подключить файл <code>style.css</code>, который лежит рядом с <code>index.html</code>? В какой части документа её записать? Ответ: ...</li>
+    <li>Какие единицы размера ты знаешь? Чем <code>rem</code> отличается от <code>px</code>? Ответ: ...</li>
+    <li>Перечисли свойства CSS для текста, которые применял на уроке. Ответ: ...</li>
+    <li>За что отвечают <code>padding</code>, <code>border</code> и <code>margin</code>? Ответ: ...</li>
+    <li>Правда ли, что блочный элемент со стилями браузера занимает всю доступную ширину? Ответ: ...</li>
+    <li>Как показать блочный элемент в строке текста? Когда лучше выбрать другой тег? Ответ: ...</li>
+    <li>Два правила <code>h1</code> задают разный <code>color</code> без <code>!important</code>. Какое победит? Ответ: ...</li>
+    <li>Какого цвета будет фон страницы?
+      <pre>body {
+  background-color: red;
+  background-color: white !important;
+  background-color: red !important;
+}</pre>
+      Ответ: ...</li>
+  </ol>
+</body>
+</html>

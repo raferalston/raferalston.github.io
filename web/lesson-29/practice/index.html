@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика · Отражение и цвет</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="palette.js"></script>
+  <script defer src="../examples/motion.js"></script>
+</head>
+<body>
+<main>
+  <h1>Измени цвет при отражении</h1>
+  <p>Открой <code>practice/palette.js</code>. Задай цвет отражения <code>#b45309</code>, сохрани файл и обнови страницу.</p>
+  <ol>
+    <li>Сделай ручные шаги и определи, на каком шаге шар отразился.</li>
+    <li>Проверь, что при отражении появился выбранный цвет. Код цвета виден под холстом.</li>
+    <li>Сбрось состояние и проверь начальный цвет.</li>
+  </ol>
+  <section aria-labelledby="motion-title">
+    <h2 id="motion-title">Проверь изменение</h2>
+    <canvas id="scene" width="320" height="180" aria-label="Холст с движущимся шаром">Ваш браузер не поддерживает холст.</canvas>
+    <div class="controls">
+      <button id="motion-step" type="button">Шаг</button>
+      <button id="motion-start" type="button">Старт</button>
+      <button id="motion-pause" type="button">Пауза</button>
+      <button id="motion-reset" type="button">Сброс</button>
+    </div>
+    <output id="motion-status" aria-live="polite"></output>
+  </section>
+  <section aria-labelledby="contact-title">
+    <h2 id="contact-title">Касание кругов</h2>
+    <p>Сравни расстояние между центрами с суммой радиусов.</p>
+    <canvas id="contact-scene" width="320" height="110" aria-label="Два круга на холсте">Ваш браузер не поддерживает холст.</canvas>
+    <button id="contact-step" type="button">Сдвинуть круг</button>
+    <output id="contact-status" data-touching="false" aria-live="polite">Между кругами есть расстояние.</output>
+  </section>
+  <p><a href="../examples/motion.html">Посмотреть пример движения</a></p>
+</main>
+</body>
+</html>

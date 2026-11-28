@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+}
+
+.menu {
+  padding: 16px;
+  color: white;
+  background-color: #206bea;
+}
+
+h2 {
+  color: white;
+  padding: 16px;
+}
+
+.comics {
+  background-color: indigo;
+}
+
+.games {
+  background-color: seagreen;
+}
+
+.accent {
+  color: tomato;
+  font-weight: 700;
+}
+
+.card {
+  width: 200px;
+  padding: 20px;
+  border: 5px solid #ffd544;
+  margin: 20px;
+}
+
+.badge {
+  padding: 4px 8px;
+  color: white;
+  background-color: tomato;
+}

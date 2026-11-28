@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <title>Рабочий список · Web 25</title>
+</head>
+<body>
+<nav id="navbar" aria-label="Материалы урока">
+  <span class="navbar-brand">Navbar</span>
+  <a href="index.html">Примеры</a>
+</nav>
+<main id="main">
+  <h1>Рабочий список</h1>
+  <h2 class="title">Add items</h2>
+  <form id="item-form">
+    <label for="item-input">Новый пункт</label>
+    <input id="item-input" type="text" class="form-control">
+    <button type="submit">Добавить</button>
+  </form>
+  <p>Добавляй и удаляй пункты. После обновления вернётся исходный список.</p>
+  <h2 class="title">Items</h2>
+  <ul id="items" class="list-group">
+    <li class="list-group-item">Item 1</li>
+    <li class="list-group-item">Item 2</li>
+    <li class="list-group-item">Item 3</li>
+    <li class="list-group-item">Item 4</li>
+  </ul>
+</main>
+<script src="make-item.js"></script>
+<script src="list.js"></script>
+</body>
+</html>

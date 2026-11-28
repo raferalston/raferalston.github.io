@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #193457;
+  background-color: #eef3fc;
+  font: 1.05rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+header {
+  margin-bottom: 1.5rem;
+}
+
+section {
+  margin-bottom: 1rem;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  border: 1px solid #b8cde9;
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+}
+
+input {
+  display: block;
+  width: min(100%, 24rem);
+  min-height: 2.75rem;
+  margin-top: 0.25rem;
+  padding: 0.4rem 0.7rem;
+  border: 2px solid #577699;
+  border-radius: 0.4rem;
+  color: inherit;
+  font: inherit;
+}
+
+input[type="text"]:focus {
+  background-color: #fff2bb;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.action {
+  display: inline-block;
+  padding: 0.6rem 0.85rem;
+  border: 2px solid currentColor;
+  border-radius: 0.45rem;
+  background-color: #eef3fc;
+  font-weight: 700;
+}
+
+.action:link {
+  color: #154b91;
+}
+
+.action:visited {
+  color: #6f277d;
+}
+
+.action:hover {
+  background-color: #d9e8ff;
+}
+
+.action:focus-visible {
+  outline: 3px solid #173c67;
+  outline-offset: 4px;
+}
+
+.action:active {
+  transform: translateY(2px);
+}
+
+.schedule p,
+.schedule h3 {
+  margin: 0.6rem 0;
+}
+
+.schedule :first-child {
+  font-weight: bold;
+}
+
+.schedule h3:nth-child(2) {
+  text-decoration: underline;
+}
+
+.schedule h3:nth-of-type(2) {
+  color: #6f277d;
+}
+
+.intro::first-letter {
+  color: #154b91;
+  font-size: 1.7em;
+  font-weight: bold;
+}
+
+.quote {
+  margin: 0;
+  padding: 0.75rem;
+  border-left: 3px solid #577699;
+  background-color: #eef3fc;
+}
+
+.quote::before {
+  content: "«";
+  color: #154b91;
+  font-weight: bold;
+}
+
+.quote::after {
+  content: "»";
+  color: #154b91;
+  font-weight: bold;
+}
+
+.action::after {
+  content: "";
+  display: block;
+  width: 1.6em;
+  height: 0.2em;
+  background-color: currentColor;
+  opacity: 0;
+}
+
+.action:hover::after,
+.action:focus-visible::after {
+  opacity: 1;
+}

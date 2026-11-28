@@ -1,0 +1,8 @@
+/* Измени эти роли. Цвета заданы непрозрачно, чтобы проверка могла их сравнить. */
+.workshop {
+  --surface: #ffffff;
+  --text: #b0b0b0;
+  --action: #cccccc;
+  --action-text: #ffffff;
+  --focus: #dddddd;
+}

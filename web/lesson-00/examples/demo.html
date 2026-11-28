@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Три идеи веб-дизайна</title>
+  <style>
+    body { font-family: sans-serif; line-height: 1.5; max-width: 60rem; margin: auto; padding: 1rem; }
+    section { margin: 2rem 0; }
+    .scene { height: 18rem; overflow-y: auto; position: relative; border: 2px solid #31577a; background: #dcefff; }
+    .sky { position: sticky; top: 0; height: 18rem; margin-bottom: -18rem; background: linear-gradient(#a5d9fa, #e2f5ff); }
+    .sky::after { content: '☁️　☁️　☀️'; font-size: 2rem; }
+    .land { position: relative; margin-top: 12rem; height: 28rem; padding: 1rem; background: linear-gradient(#78bb76, #438850); color: #102d18; }
+    .palettes { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .palette { flex: 1 1 12rem; padding: 1rem; border-radius: .5rem; }
+    .warm { background: #ffe4c4; color: #71320c; }
+    .cool { background: #d7efff; color: #154773; }
+    .state { padding: 1rem; background: #e9edf2; border: 2px solid #667; }
+    .state.active { background: #fff0b8; border-color: #8b6500; }
+    button { font: inherit; padding: .5rem 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Три идеи веб-дизайна</h1>
+  <section>
+    <h2>Глубина при прокрутке</h2>
+    <p>Прокрути картинку вниз: небо остаётся на месте, а земля движется. Так создаётся ощущение глубины.</p>
+    <div class="scene" tabindex="0" role="region" aria-label="Прокручиваемая картинка с небом и землёй">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="land"><p>Передний план: земля</p><p>Прокручивай дальше!</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Палитра меняет настроение</h2>
+    <p>Сравни одни и те же слова в тёплой и прохладной палитрах.</p>
+    <div class="palettes">
+      <div class="palette warm"><h3>Моя мастерская</h3><p>Здесь рождаются идеи.</p></div>
+      <div class="palette cool"><h3>Моя мастерская</h3><p>Здесь рождаются идеи.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Реакция на действие</h2>
+    <p>Нажми кнопку мышью или выбери её клавишей Tab и нажми Enter или пробел.</p>
+    <div class="state" id="workshop-state"><p id="state-text" role="status">В мастерской спокойно.</p></div>
+    <p><button type="button" id="toggle-state" aria-pressed="false">Свет в мастерской</button></p>
+  </section>
+  <script>
+    const button = document.getElementById('toggle-state');
+    const state = document.getElementById('workshop-state');
+    const text = document.getElementById('state-text');
+    button.addEventListener('click', () => {
+      const active = button.getAttribute('aria-pressed') === 'true';
+      button.setAttribute('aria-pressed', String(!active));
+      state.classList.toggle('active', !active);
+      text.textContent = active ? 'В мастерской спокойно.' : 'В мастерской светло!';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Объекты и машинка · Web 28</title>
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="objects.js"></script>
+  <script defer src="car.js"></script>
+</head>
+<body>
+<main>
+  <h1>Объекты и машинка</h1>
+  <p>Создай объекты по одному конструктору и посмотри, как метод использует данные каждого объекта.</p>
+  <section aria-labelledby="animals-title">
+    <h2 id="animals-title">Два объекта Animal</h2>
+    <p>У Мурки и Бобика один метод <code>speak</code>, но свои имя и звук.</p>
+    <div class="controls">
+      <button type="button" data-animal="0">Голос Мурки</button>
+      <button type="button" data-animal="1">Голос Бобика</button>
+    </div>
+    <output id="animal-result" aria-live="polite">Выбери животное.</output>
+  </section>
+  <section aria-labelledby="car-title">
+    <h2 id="car-title">Управляй машинкой</h2>
+    <p>Координаты начинаются с нуля. Машинка остаётся внутри поля 5 × 5.</p>
+    <div id="car-grid" role="img" aria-label="Поле машинки 5 на 5"></div>
+    <output id="car-position" aria-live="polite"></output>
+    <div class="controls">
+      <button type="button" data-dx="0" data-dy="-1">Вверх</button>
+      <button type="button" data-dx="-1" data-dy="0">Влево</button>
+      <button type="button" data-dx="1" data-dy="0">Вправо</button>
+      <button type="button" data-dx="0" data-dy="1">Вниз</button>
+    </div>
+  </section>
+  <p><a href="race.html">Открыть гонку объектов</a></p>
+</main>
+</body>
+</html>

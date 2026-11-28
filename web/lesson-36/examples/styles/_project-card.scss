@@ -1,0 +1,18 @@
+@use 'tokens' as t;
+
+.project-card {
+  min-height: 230px;
+  padding: 16px;
+  background: t.$paper;
+  &__title {
+    margin: 20px 0 7px;
+    font-size: 24px;
+    line-height: 30px;
+  }
+  &--journal &__cover { background: t.$sand; }
+}
+.project-card__cover {
+  height: 110px; padding: 38px 16px; background: t.$mint;
+  font-size: 24px; line-height: 30px; font-weight: 800;
+}
+.project-card p { color: t.$body; font-size: 16px; line-height: 20px; }

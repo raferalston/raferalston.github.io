@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <title>События · Web 25</title>
+</head>
+<body>
+<nav aria-label="Материалы урока"><span class="navbar-brand">События</span><a href="index.html">Примеры</a></nav>
+<main>
+  <h1>События ввода и указателя</h1>
+  <p><label for="event-input">Напиши сообщение</label></p>
+  <input id="event-input" type="text">
+  <p>Введено: <span id="input-output"></span></p>
+  <p>Нажми стрелку влево и сравни текст со значением клавиши: <span id="key-output">—</span>.</p>
+  <p>Подвигай указателем внутри области. Координаты показываются в пикселях относительно неё.</p>
+  <div id="box">Область для указателя</div>
+  <p id="coordinates" role="status">x: —, y: —</p>
+</main>
+<script src="events.js"></script>
+</body>
+</html>

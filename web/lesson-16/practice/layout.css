@@ -1,0 +1,15 @@
+/* Эти стили помогают читать страницу до выполнения задания. */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font: 1rem/1.5 system-ui, sans-serif; color: #29223b; background: #f7f3ec; }
+.page { max-width: 1100px; margin: auto; }
+.page > * { min-width: 0; padding: 24px; border: 2px solid #29223b; border-radius: 12px; }
+.site-header { background: #f9d979; }
+.schedule { background: #e8def8; }
+.content { background: #d7eee6; }
+.site-footer { background: #f5c9b5; }
+a { color: #40229a; }
+:focus-visible { outline: 3px solid #4c2ab5; outline-offset: 3px; }
+
+/* TODO: сделай .page сеткой с gap. Сначала расположи области в один столбец. */
+/* TODO: от 720px создай две колонки; шапка и подвал занимают обе,
+   расписание находится слева, основное содержание — справа. */

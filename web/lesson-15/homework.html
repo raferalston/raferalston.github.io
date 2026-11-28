@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Самостоятельная работа · Web 15 · KidKod</title>
+  <style>
+    body { margin: 0; color: #172d42; background: #f5f8fb; font: 18px/1.6 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { line-height: 1.2; color: #123e64; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin-top: 2em; font-size: 1.5rem; }
+    a { color: #075bad; }
+    a:focus-visible { outline: 3px solid #e99100; outline-offset: 3px; }
+    code { padding: .08em .25em; border-radius: .2em; background: #e4edf5; overflow-wrap: anywhere; }
+    li { margin: .65em 0; }
+    .intro { padding-left: 18px; border-left: 4px solid #1b7bc1; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>Web · урок 15</p>
+    <h1>Каталог городских маршрутов</h1>
+    <p class="intro">Изучи готовые компоненты Bootstrap и собери страницу из классов фреймворка.</p>
+
+    <h2>1. Познакомься с компонентами и темами</h2>
+    <p>При подключённом интернете открой <a href="https://getbootstrap.com/docs/5.3/components/accordion/">раздел компонентов Bootstrap</a> и <a href="https://bootswatch.com/">темы Bootswatch</a>. Выбери по одному примеру и расскажи, для чего они нужны. Назови, что меняет тема. В учебной странице ниже уже есть локальная копия стандартных стилей Bootstrap 5.3.9.</p>
+
+    <h2>2. Собери страницу маршрутов</h2>
+    <p>Открой <a href="practice/start.html">заготовку</a> в браузере и редакторе. Сохраняй папки <code>practice/</code> и <code>assets/</code> рядом внутри папки урока. Путь <code>../assets/bootstrap-5.3.9/bootstrap.min.css</code> отсчитывается от файла в <code>practice/</code>.</p>
+    <ol>
+      <li>В заготовке найди строку <code>link</code> и убери атрибут <code>disabled</code>, чтобы подключить локальный Bootstrap. Сохрани файл и обнови страницу.</li>
+      <li>Добавь класс <code>container</code> к основному содержимому.</li>
+      <li>Оформи сообщение классами <code>alert alert-success</code>, а ссылку на маршруты — классами <code>btn btn-primary</code>. Проверь, что ссылка ведёт к разделу маршрутов.</li>
+      <li>Для списка маршрутов добавь <code>row</code>. Каждому из трёх непосредственных дочерних блоков добавь <code>col col-12 col-md-4</code>.</li>
+      <li>Заполни три маршрута своими названиями и описаниями. Сохрани файл.</li>
+    </ol>
+
+    <h2>Проверь результат</h2>
+    <ul>
+      <li>На ширинах 390 и 767 CSS px маршруты расположены друг под другом. На 768 и 1440 CSS px они стоят в один ряд.</li>
+      <li>Ссылка «К маршрутам» работает с клавиатуры и ведёт к разделу. Текст читается без горизонтальной прокрутки.</li>
+      <li>После загрузки файлов страницу можно открыть без сети. Для первого задания с официальными сайтами нужен интернет.</li>
+    </ul>
+    <p>Для сдачи передай изменённый <code>practice/start.html</code> и папку <code>assets/</code>, сохранив их взаимное расположение.</p>
+  </main>
+</body>
+</html>

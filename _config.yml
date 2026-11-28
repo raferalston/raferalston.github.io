@@ -1,0 +1,18 @@
+# Keep Web classroom resources that Jekyll otherwise excludes.
+include:
+  - web/lesson-32/vendor/anime.LICENSE
+  - web/lesson-32/vendor/anime.umd.min.js
+  - web/lesson-32/vendor/embla-carousel.umd.js
+  - web/lesson-32/vendor/embla.LICENSE
+  - web/lesson-34/examples/styles/_layout.scss
+  - web/lesson-34/examples/styles/_project-card.scss
+  - web/lesson-34/examples/styles/_tokens.scss
+  - web/lesson-35/examples/styles/_breakpoints.scss
+  - web/lesson-35/examples/styles/_layout.scss
+  - web/lesson-35/examples/styles/_project-card.scss
+  - web/lesson-35/examples/styles/_skill-meter.scss
+  - web/lesson-35/examples/styles/_tokens.scss
+  - web/lesson-36/examples/styles/_breakpoints.scss
+  - web/lesson-36/examples/styles/_layout.scss
+  - web/lesson-36/examples/styles/_project-card.scss
+  - web/lesson-36/examples/styles/_tokens.scss

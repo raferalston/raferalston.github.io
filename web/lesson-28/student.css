@@ -1,0 +1,17 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; line-height: 1.5; color: #193457; background: #edf4ff; }
+body { margin: 0; }
+main { max-width: 52rem; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1, h2 { line-height: 1.2; }
+section { background: #fff; border: 1px solid #c7dafa; border-radius: 1rem; padding: 1rem; margin-block: 1rem; }
+a { color: #184f9e; }
+button { min-height: 2.75rem; padding: .45rem .85rem; border: 1px solid #245da9; border-radius: .6rem; color: #193457; background: #eaf2ff; font: inherit; cursor: pointer; }
+button:hover { background: #c7dafa; }
+:focus-visible { outline: 3px solid #193457; outline-offset: 3px; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+output { display: block; min-height: 1.5em; font-weight: 600; }
+#car-grid { display: grid; grid-template-columns: repeat(5, 1fr); max-width: 18rem; gap: .25rem; }
+.grid-cell { aspect-ratio: 1; display: grid; place-items: center; border: 1px solid #b7cdee; background: #edf4ff; border-radius: .3rem; font-size: 1.4rem; }
+.grid-cell[aria-current] { background: #d2e8fa; }
+.race-row { display: grid; grid-template-columns: minmax(4rem, 6rem) minmax(0, 1fr) 2rem; align-items: center; gap: .5rem; margin-block: .75rem; }
+.race-row progress { width: 100%; height: 1.5rem; accent-color: #245da9; }
+@media (max-width: 420px) { .race-row { grid-template-columns: minmax(4rem, 5rem) minmax(0, 1fr) 1.5rem; } }

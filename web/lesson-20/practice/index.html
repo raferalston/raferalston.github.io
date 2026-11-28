@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <title>Объекты JavaScript · Практика</title>
+  <script src="start.js" defer></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Материалы урока"><a href="../examples/index.html">К примерам</a></nav>
+  <p class="eyebrow">КИДКОД · Веб-дизайн · Урок 20</p>
+  <h1>Самостоятельная практика</h1>
+  <section>
+    <h2>Подготовка</h2>
+    <p>Распакуй ученический ZIP в рабочую папку. Внутри practice найди <a href="start.js">стартовый файл</a> и index.html.</p>
+    <p>Открой распакованный <code>start.js</code> в редакторе и дописывай код. Сохрани файл с тем же именем. Открой соседний <code>index.html</code> в браузере. В Chromium выбери ⋮ → «Дополнительные инструменты» → «Инструменты разработчика» → <strong>Console</strong>. Сохраняй файл и обновляй страницу, чтобы увидеть вывод <code>console.log()</code>.</p>
+  </section>
+  <section>
+    <h2>Карточка игры</h2>
+    <ol>
+      <li>Создай объект с карточкой своей игры. Добавь пять свойств, например название, жанр, год, число игроков и оценку.</li>
+      <li>Выведи значение свойства с допустимым именем сначала через точку, затем через квадратные скобки.</li>
+      <li>Добавь новое свойство, измени одно из прежних значений и удали добавленное свойство через <code>delete</code>. Выведи карточку и проверь её ключи через <code>Object.keys()</code>.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Два игрока</h2>
+    <ol>
+      <li>Создай карточки <code>playerOne</code> и <code>playerTwo</code>: Луна начинает с 2 очками, Риф — с 5. Положи обе карточки по порядку в массив <code>players</code>.</li>
+      <li>Обращаясь к карточке через <code>players</code>, измени имя первого игрока на «Искра», прибавь 1 к его очкам и добавь свойство <code>items</code> с массивом <code>['меч', 'щит']</code>.</li>
+      <li>Выведи обе карточки и первый предмет первого игрока. Проверь, что у Искры 3 очка, а имя и 5 очков Рифа не изменились.</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>

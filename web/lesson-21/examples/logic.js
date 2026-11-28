@@ -1,0 +1,11 @@
+const score = 2;
+const ready = true;
+const bonus = false;
+console.log(!false);
+console.log(false || true);
+console.log(true && false);
+const enough = score >= 2;
+const canPlay = enough && ready;
+console.log(enough);
+console.log(canPlay);
+console.log(canPlay || bonus);

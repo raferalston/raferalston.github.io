@@ -1,0 +1,39 @@
+.workshop {
+  --surface: hsl(210 55% 95%);
+  --text: hsl(210 60% 18%);
+  --action: hsl(210 75% 30%);
+  --action-text: #fff;
+  --focus: hsl(210 85% 30%);
+}
+[data-scheme="complementary"] .workshop { --action: hsl(30 90% 28%); --focus: hsl(30 90% 28%); }
+[data-scheme="analogous"] .workshop { --action: hsl(240 65% 32%); --focus: hsl(180 90% 24%); }
+[data-scheme="triad"] .workshop { --action: hsl(330 75% 30%); --focus: hsl(90 80% 24%); }
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.swatches li {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.swatches span {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 1px solid currentColor;
+  border-radius: .25rem;
+}
+
+.format-hex { background-color: #336699; }
+.format-rgb { background-color: rgb(51 102 153); }
+.format-hsl { background-color: hsl(210 50% 40%); }
+.swatch-surface { background-color: var(--surface); }
+.swatch-text { background-color: var(--text); }
+.swatch-action { background-color: var(--action); }
+.swatch-focus { background-color: var(--focus); }

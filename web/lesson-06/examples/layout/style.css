@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+}
+
+.menu {
+  padding: 16px;
+  color: white;
+  background-color: teal;
+}
+
+.header {
+  padding: 16px;
+  color: white;
+  background-color: darkred;
+}
+
+.comics {
+  padding: 16px;
+  color: white;
+  background-color: darkblue;
+}
+
+.games {
+  padding: 16px;
+  color: white;
+  background-color: darkgreen;
+}

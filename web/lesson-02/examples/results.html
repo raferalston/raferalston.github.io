@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Результаты поиска — Каталог мастерской</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+  <main>
+    <h1>Результаты поиска</h1>
+    <div id="results"></div>
+    <a href="index.html">← Вернуться к поиску</a>
+  </main>
+  <script>
+    const query = new URLSearchParams(window.location.search).get('q') || '';
+    const results = document.getElementById('results');
+    const topics = [
+      { name: 'HTML', description: 'Помогает создать структуру страницы.' },
+      { name: 'CSS', description: 'Помогает оформить страницу.' },
+      { name: 'Браузер', description: 'Открывает и показывает веб-страницы.' }
+    ];
+    const term = query.trim();
+    if (!term) {
+      results.textContent = 'Введите тему, чтобы начать поиск.';
+    } else {
+      const heading = document.createElement('p');
+      heading.textContent = `Вы искали: ${query}`;
+      results.append(heading);
+      const matches = topics.filter(topic => topic.name.toLocaleLowerCase().includes(term.toLocaleLowerCase()));
+      if (!matches.length) {
+        const message = document.createElement('p');
+        message.textContent = 'По этой теме ничего не нашлось. Попробуйте другой запрос.';
+        results.append(message);
+      } else {
+        const list = document.createElement('ul');
+        list.className = 'topics';
+        for (const topic of matches) {
+          const item = document.createElement('li');
+          const title = document.createElement('h2');
+          title.textContent = topic.name;
+          const description = document.createElement('p');
+          description.textContent = topic.description;
+          item.append(title, description);
+          if (topic.name === 'HTML') {
+            const clue = document.createElement('p');
+            clue.className = 'clue';
+            clue.textContent = 'Слово для ответа: МАЯК';
+            item.append(clue);
+          }
+          list.append(item);
+        }
+        results.append(list);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f3ff; color: #252044; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 70rem; margin: auto; padding: 1.5rem; }
+section { margin: 1.5rem 0; padding: 1.25rem; background: white; border-radius: 1rem; }
+h1, h2, h3 { line-height: 1.2; }
+.control { display: inline-flex; gap: .5rem; align-items: center; padding: .75rem; background: #e5dcff; border-radius: .5rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: 1rem; }
+button { padding: .75rem 1rem; border: 2px solid #5832a5; border-radius: .5rem; color: white; background: #5832a5; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #dc7900; outline-offset: 4px; }
+.instant:hover, .instant:focus-visible { background: #00816b; }
+.transition {
+  transition: background-color 1s ease;
+}
+.transition:hover,
+.transition:focus-visible {
+  background: #00816b;
+}
+.track { overflow: hidden; min-height: 4rem; padding: .5rem; background: #f3ecff; }
+.traveler { width: 2rem; height: 2rem; border-radius: .25rem; background-color: #5832a5; }
+@keyframes travel {
+  from { transform: translateX(0); }
+  50% {
+    transform: translateX(3rem) scale(1.15);
+    background-color: #d13a58;
+  }
+  to { transform: translateX(6rem); }
+}
+#motion:checked ~ .lab-content .traveler {
+  animation: travel 2s ease-in-out 200ms 2 alternate;
+}
+.loading { display: flex; align-items: center; gap: .75rem; }
+.spinner { width: 2rem; height: 2rem; border: .25rem solid #ddd2f7; border-top-color: #5832a5; border-radius: 50%; }
+@keyframes spin {
+  to { transform: rotate(1turn); }
+}
+#motion:checked ~ .lab-content .spinner {
+  animation: spin 1s linear infinite;
+}
+.scenes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.scene { position: relative; overflow: hidden; min-height: 12rem; padding: 1rem; border-radius: .75rem; }
+.scene h3, .scene p { position: relative; z-index: 1; }
+.scene p { margin-top: 6rem; }
+.spring { background: #e4f7e0; }
+.summer { background: #fff1bb; }
+.winter { background: #e1f2ff; }
+.particle { position: absolute; top: 3rem; left: 15%; font-size: 1.5rem; }
+.particle:nth-of-type(2) { left: 48%; font-size: 2rem; }
+.particle:nth-of-type(3) { left: 75%; font-size: 1rem; }
+@keyframes fall {
+  from { transform: translateY(-5rem) rotate(0); }
+  to { transform: translateY(10rem) rotate(1turn); }
+}
+#motion:checked ~ .lab-content .particle {
+  animation-name: fall;
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: backwards;
+}
+#motion:checked ~ .lab-content .particle:nth-of-type(2) { animation-duration: 4s; animation-delay: .6s; }
+#motion:checked ~ .lab-content .particle:nth-of-type(3) { animation-duration: 5s; animation-delay: 1.2s; }
+@media (prefers-reduced-motion: reduce) {
+  #motion:checked ~ .lab-content .traveler,
+  #motion:checked ~ .lab-content .spinner,
+  #motion:checked ~ .lab-content .particle {
+    animation-name: none;
+  }
+
+  .transition { transition: none; }
+}

@@ -1,0 +1,51 @@
+.expedition-intro {
+  background: #edf5ff;
+}
+
+.view-panel {
+  display: grid;
+  min-height: 13rem;
+  place-items: center;
+  padding: 1rem 16%;
+  text-align: center;
+}
+
+.garden-view {
+  background:
+    radial-gradient(ellipse at 18% 84%, #30604c 0 23%, transparent 24%),
+    radial-gradient(ellipse at 71% 108%, #417456 0 45%, transparent 46%),
+    linear-gradient(#1a524f, #547a58);
+}
+
+.river-view {
+  background:
+    linear-gradient(150deg, transparent 50%, #31537b 51% 60%, transparent 61%),
+    linear-gradient(#26496a 56%, #407687 57%);
+}
+
+.view-label {
+  border-radius: .75rem;
+  background: #142f46;
+  color: white;
+  padding: .5rem 1rem;
+  font-weight: 700;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  border-radius: .5rem;
+  background-color: #142f46;
+  background-size: 64%;
+}
+
+.carousel-control-prev:focus-visible,
+.carousel-control-next:focus-visible {
+  z-index: 2;
+  outline: .2rem solid white;
+  outline-offset: -.4rem;
+}

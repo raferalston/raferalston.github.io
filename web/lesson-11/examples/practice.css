@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #252044; background: #f5f3ff; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 52rem; margin: auto; padding: 1.5rem; }
+.control { display: inline-flex; gap: .5rem; align-items: center; padding: .75rem; background: #e5dcff; border-radius: .5rem; }
+input:focus-visible, a:focus-visible { outline: 3px solid #dc7900; outline-offset: 4px; }
+.practice-scene { position: relative; overflow: hidden; min-height: 15rem; margin-top: 1rem; background: #e4f7e0; border-radius: 1rem; }
+.practice-particle { position: absolute; top: 2rem; left: 35%; font-size: 2rem; }
+.practice-symbol { display: block; }
+/* Здесь создайте @keyframes fall и подключите его к .practice-particle.
+   Для включения используйте #practice-motion:checked ~ .practice-scene. */
+@media (prefers-reduced-motion: reduce) {
+  .practice-particle, .practice-symbol { animation: none !important; }
+}

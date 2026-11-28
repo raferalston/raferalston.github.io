@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Гонка объектов · Web 28</title>
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="race.js"></script>
+  <script defer src="participants.js"></script>
+  <script defer src="race-ui.js"></script>
+</head>
+<body>
+<main>
+  <h1>Гонка объектов</h1>
+  <p>У каждого участника свои имя, шаг и положение. За один ход каждый сдвигается на свой шаг. Финиш на отметке 12.</p>
+  <section aria-labelledby="race-title">
+    <h2 id="race-title">Дорожка</h2>
+    <div id="race"></div>
+    <div class="controls">
+      <button id="race-step" type="button">Шаг</button>
+      <button id="race-start" type="button">Старт</button>
+      <button id="race-stop" type="button">Стоп</button>
+      <button id="race-reset" type="button">Сброс</button>
+    </div>
+    <output id="race-result" aria-live="polite">Готовы к старту.</output>
+  </section>
+  <p><a href="index.html">Вернуться к объектам и машинке</a> · <a href="../practice/index.html">Самостоятельная практика</a></p>
+</main>
+</body>
+</html>

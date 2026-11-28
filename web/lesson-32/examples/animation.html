@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анимация счётчика</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="../vendor/anime.umd.min.js"></script>
+  <script defer src="setup.js"></script>
+  <script defer src="counter.js"></script>
+</head>
+<body>
+<main>
+  <div class="counter-intro">
+    <h1>Анимация счётчика</h1>
+    <p>Прокрути страницу к счётчику. Библиотека Anime.js плавно изменит значение.</p>
+
+    <p><a href="#counter-demo">Перейти к счётчику</a></p>
+  </div>
+  <section id="counter-demo" aria-labelledby="counter-title">
+    <h2 id="counter-title">Счётчик проектов</h2>
+    <div class="counter-number" id="counter-value" aria-label="Количество проектов">0</div>
+    <output id="counter-status" aria-live="polite">Загружаем пример…</output>
+    <div class="controls"><button id="counter-replay" type="button" disabled>Повторить</button></div>
+  </section>
+  <p><a href="../examples/index.html">Открыть карусель</a></p>
+</main>
+</body>
+</html>

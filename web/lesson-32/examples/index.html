@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карусель учебных проектов</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="../vendor/embla-carousel.umd.js"></script>
+  <script defer src="carousel.js"></script>
+</head>
+<body>
+<main>
+  <h1>Карусель учебных проектов</h1>
+  <p>Кнопки переключают карточки. Библиотека Embla Carousel размещена рядом с примером.</p>
+  <section aria-labelledby="projects-title">
+    <h2 id="projects-title">Проекты</h2>
+    <div class="embla" id="carousel">
+      <div class="embla__viewport">
+        <div class="embla__container">
+          <div class="embla__slide"><article class="project"><h3>Погода</h3><p>Показываем температуру и описание дня.</p></article></div>
+          <div class="embla__slide"><article class="project"><h3>Словарь</h3><p>Сохраняем новые слова и их значения.</p></article></div>
+          <div class="embla__slide"><article class="project"><h3>Портфолио</h3><p>Собираем работы в одном месте.</p></article></div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="carousel-prev" type="button" disabled>Назад</button>
+        <button id="carousel-next" type="button" disabled>Вперёд</button>
+      </div>
+      <output id="carousel-status" aria-live="polite">Загружаем карусель…</output>
+    </div>
+  </section>
+  <p><a href="animation.html">Открыть пример анимации</a></p>
+</main>
+</body>
+</html>

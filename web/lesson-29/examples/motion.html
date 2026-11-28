@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas · Движение шара</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <script defer src="palette.js"></script>
+  <script defer src="motion.js"></script>
+</head>
+<body>
+<main>
+  <h1>Движение на холсте</h1>
+  <p>Шар хранит положение, скорость и радиус. После каждого шага холст очищается и шар рисуется снова.</p>
+  <section aria-labelledby="motion-title">
+    <h2 id="motion-title">Положение шара</h2>
+    <canvas id="scene" width="320" height="180" aria-label="Холст с движущимся шаром">Ваш браузер не поддерживает холст.</canvas>
+    <div class="controls">
+      <button id="motion-step" type="button">Шаг</button>
+      <button id="motion-start" type="button">Старт</button>
+      <button id="motion-pause" type="button">Пауза</button>
+      <button id="motion-reset" type="button">Сброс</button>
+    </div>
+    <output id="motion-status" aria-live="polite"></output>
+    <p>Попробуй три шага. Центр дойдёт до x = 310 и шар отразится от правой стенки.</p>
+  </section>
+  <section aria-labelledby="contact-title">
+    <h2 id="contact-title">Касание кругов</h2>
+    <p>Первый круг с радиусом 20 находится в (100, 80). У второго радиус тоже равен 20.</p>
+    <canvas id="contact-scene" width="320" height="110" aria-label="Два круга на холсте">Ваш браузер не поддерживает холст.</canvas>
+    <button id="contact-step" type="button">Сдвинуть круг</button>
+    <output id="contact-status" data-touching="false" aria-live="polite">Между кругами есть расстояние.</output>
+    <p>Когда расстояние между центрами равно 40, границы кругов касаются.</p>
+  </section>
+  <p><a href="index.html">Вернуться к фигурам</a> · <a href="../practice/index.html">Самостоятельная практика</a></p>
+</main>
+</body>
+</html>

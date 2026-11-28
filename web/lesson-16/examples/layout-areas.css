@@ -1,0 +1,19 @@
+@media (min-width: 720px) {
+  .workshop {
+    grid-template-columns:
+      minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas:
+      "intro intro menu"
+      "intro intro feature"
+      "flavor ingredients feature"
+      "footer footer feature";
+  }
+
+  .intro { grid-area: intro; }
+  .menu { grid-area: menu; }
+  .feature { grid-area: feature; }
+  .flavor { grid-area: flavor; }
+  .ingredients { grid-area: ingredients; }
+  .footer { grid-area: footer; }
+}

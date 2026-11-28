@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../student.css">
+  <title>Lesson 24 DOM tree</title>
+</head>
+<body>
+<nav id="navbar" aria-label="Материалы урока"><span class="navbar-brand">Navbar</span><a href="index.html">Все примеры</a></nav>
+<main id="main">
+  <p class="eyebrow">КИДКОД · Лаборатория DOM</p>
+  <p id="demo-status" role="status">Загружаем пример…</p>
+  <h2 class="title">Add items</h2>
+  <form onsubmit="return false">
+    <label for="item-input">Новый пункт</label>
+    <input id="item-input" type="text">
+    <input type="submit" value="submit" disabled>
+  </form>
+  <p>Форма и кнопка пока не выполняют действий: события изучим на следующем уроке.</p>
+  <h2 class="title">Items</h2>
+  <ul id="items">
+    <li class="list-group-item">Item 1</li>
+    <li class="list-group-item">Item 2</li>
+    <li class="list-group-item">Item 3</li>
+    <li class="list-group-item">Item 4</li>
+  </ul>
+  <button id="button" type="button">Кнопка для следующего урока</button>
+</main>
+<script>
+  const examples = ['properties', 'by-id', 'collections', 'first-match', 'all-matches', 'tree'];
+  const example = new URLSearchParams(location.search).get('example');
+  const status = document.getElementById('demo-status');
+  if (examples.includes(example)) {
+    status.textContent = 'Пример: ' + example + '. Проверь результат на странице и в консоли.';
+    const script = document.createElement('script');
+    script.src = example + '.js';
+    document.body.appendChild(script);
+  } else {
+    status.textContent = 'Пример не найден. Выбери его в списке примеров.';
+  }
+</script>
+</body>
+</html>

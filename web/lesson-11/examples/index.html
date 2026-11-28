@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Лаборатория CSS-анимации</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Лаборатория CSS-анимации</h1>
+  <p>Наведите указатель на кнопки или перейдите к ним клавишей Tab. Затем включите движение и сравните примеры.</p>
+  <input id="motion" type="checkbox" autocomplete="off"> <label class="control" for="motion">Включить длительное движение</label>
+  <div class="lab-content">
+    <section>
+      <h2>Мгновенно и с переходом</h2>
+      <div class="buttons"><button class="instant">Мгновенно</button><button class="transition">С переходом</button></div>
+      <p>Оба состояния работают и при наведении, и при фокусе с клавиатуры.</p>
+    </section>
+    <section>
+      <h2>Ключевые кадры: путешествие</h2>
+      <div class="track"><div class="traveler" aria-hidden="true"></div></div>
+      <p>Два прохода в противоположных направлениях: начало, середина и конец.</p>
+    </section>
+    <section>
+      <h2>Индикатор загрузки</h2>
+      <div class="loading"><span class="spinner" aria-hidden="true"></span><span role="status">Загрузка: пример индикатора</span></div>
+    </section>
+    <section>
+      <h2>Три сезона</h2>
+      <div class="scenes">
+        <article class="scene spring"><h3>Весна</h3><span class="particle" aria-hidden="true">🌸</span><span class="particle" aria-hidden="true">🌼</span><span class="particle" aria-hidden="true">🌸</span><p>Цветы</p></article>
+        <article class="scene summer"><h3>Лето</h3><span class="particle" aria-hidden="true">☀</span><span class="particle" aria-hidden="true">🍃</span><span class="particle" aria-hidden="true">☀</span><p>Солнечные искры и листья</p></article>
+        <article class="scene winter"><h3>Зима</h3><span class="particle" aria-hidden="true">❄</span><span class="particle" aria-hidden="true">❅</span><span class="particle" aria-hidden="true">❄</span><p>Снежинки</p></article>
+      </div>
+    </section>
+  </div>
+  <p><a href="../homework.html">Перейти к самостоятельной практике</a></p>
+</main>
+</body>
+</html>

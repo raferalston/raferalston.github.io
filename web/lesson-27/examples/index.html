@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лаборатория Web 27</title>
+  <link rel="stylesheet" href="../student.css">
+  <script src="timers.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Лаборатория Web 27</h1>
+    <p><a href="treasure.html">Играть в «Поиск сокровищ»</a></p>
+    <section aria-labelledby="once">
+      <h2 id="once">Одно действие после задержки</h2>
+      <p>Покажите сигнал. Через секунду он погаснет. Нажмите снова до конца секунды и сравните.</p>
+      <div class="controls">
+        <button id="show-signal" type="button">Подать сигнал</button>
+        <button id="cancel-signal" type="button">Погасить сейчас</button>
+      </div>
+      <p id="signal" role="status">Сигнал погашен</p>
+    </section>
+    <section aria-labelledby="repeat">
+      <h2 id="repeat">Повторяющееся действие</h2>
+      <p>Запустите счётчик, остановите его и подождите. Затем продолжите счёт с того же числа.</p>
+      <div class="controls">
+        <button id="start-counter" type="button">Запустить счётчик</button>
+        <button id="stop-counter" type="button">Остановить счётчик</button>
+      </div>
+      <p>Число шагов <strong id="count">0</strong></p>
+    </section>
+    <p><a href="../practice/index.html">Открыть самостоятельную практику</a></p>
+  </main>
+</body>
+</html>

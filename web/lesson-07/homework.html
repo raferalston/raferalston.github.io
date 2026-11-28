@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Домашнее задание — flex-контейнер и анимация</title>
+</head>
+<body>
+  <h1>Домашнее задание: своя карточка</h1>
+  <ol>
+    <li>Сохрани в одной папке <a href="examples/index.html" download>index.html</a> и <a href="examples/style.css" download>style.css</a>. Можно продолжить карточку, собранную на уроке. Открой обе копии в редакторе, а <code>index.html</code> — ещё и в браузере.</li>
+    <li>Собери макет: у <code>.container</code> части идут сверху вниз (<code>flex-direction: column</code>), верхняя часть забирает свободное место (<code>flex-grow: 1</code>), кнопки стоят в ряд с промежутками (<code>justify-content: space-around</code>), надписи — в центре кнопок, а карточка — в центре окна без полосы прокрутки.</li>
+    <li>Придумай свою тему: название, одну-две строки описания и надписи кнопок. Тема вымышленная, личные данные не нужны. Оформи текст: <code>color</code>, <code>font-size</code>, <code>font-weight</code>, <code>font-family</code>.</li>
+    <li>Добавь третью кнопку <code>.info</code>. Подбери ширину кнопок так, чтобы между ними остались промежутки.</li>
+    <li>Сделай подъём карточки при наведении: несколько резких теней <code>box-shadow</code> своего цвета с шагом в 1 пиксель и сдвиг <code>transform: translate()</code> на расстояние самой дальней тени. Добавь <code>transition</code> в обычное правило <code>.container</code>.</li>
+    <li>Сделай так, чтобы кнопка при наведении плавно меняла фон: правило <code>.info:hover</code> и <code>transition</code> в правиле <code>.info</code>.</li>
+    <li>Проверь анимацию в инструментах разработчика: на вкладке Elements выдели <code>div.container</code>, в панели Styles нажми <code>:hov</code> и отметь <code>:hover</code>. Найди правило <code>.container:hover</code>.</li>
+  </ol>
+  <h2>Короткая проверка</h2>
+  <p>Открой этот HTML-файл в текстовом редакторе и впиши ответы после вопросов. Сохрани свою копию файла.</p>
+  <ol>
+    <li>Повторение урока 6: чем <code>display: inline-block</code> отличается от <code>display: inline</code>? Ответ: ...</li>
+    <li>Что делает <code>display: flex</code> у элемента? Какие элементы становятся его предметами? Ответ: ...</li>
+    <li>Какое свойство ставит предметы flex-контейнера сверху вниз? Ответ: ...</li>
+    <li>В контейнере с <code>flex-direction: row</code> куда выравнивает <code>justify-content</code>, а куда — <code>align-items</code>? Что меняется в <code>column</code>? Ответ: ...</li>
+    <li>Как <code>justify-content: space-around</code> распределяет свободное место? Ответ: ...</li>
+    <li>Зачем верхней части карточки <code>flex-grow: 1</code>? Ответ: ...</li>
+    <li>Какие свойства у <code>body</code> ставят карточку в центр окна? Зачем <code>margin: 0</code>? Ответ: ...</li>
+    <li>В какое правило записать <code>transition</code>, чтобы карточка плавно и поднималась, и опускалась? Ответ: ...</li>
+    <li>Что означает каждая часть <code>box-shadow: 4px 3px 0 1px #008080</code>? Ответ: ...</li>
+    <li>Куда сдвинет элемент <code>transform: translate(-4px, -4px)</code>? Ответ: ...</li>
+  </ol>
+</body>
+</html>

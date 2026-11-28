@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #193457;
+  background: #edf4ff;
+}
+body { margin: 0; }
+main { max-width: 52rem; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1, h2 { line-height: 1.2; }
+section { background: #fff; border: 1px solid #c7dafa; border-radius: 1rem; padding: 1rem; margin-block: 1rem; }
+a { color: #184f9e; }
+button { min-height: 2.75rem; padding: .45rem .85rem; border: 1px solid #245da9; border-radius: .6rem; color: #193457; background: #eaf2ff; font: inherit; cursor: pointer; }
+button:hover:enabled { background: #c7dafa; }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid #193457; outline-offset: 3px; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+.embla.is-ready .embla__viewport { overflow: hidden; }
+.embla.is-ready .embla__container { display: flex; touch-action: pan-y pinch-zoom; }
+.embla__slide { flex: 0 0 100%; min-width: 0; padding: .2rem; box-sizing: border-box; }
+.project { min-height: 9rem; padding: 1rem; border-radius: .7rem; background: #e7f0ff; }
+.project h3 { margin-top: 0; }
+.counter-intro { min-height: 100vh; }
+.counter-number { font-size: clamp(3rem, 12vw, 6rem); font-weight: 700; color: #245da9; }
+output { display: block; font-weight: 600; }
+code { overflow-wrap: anywhere; }

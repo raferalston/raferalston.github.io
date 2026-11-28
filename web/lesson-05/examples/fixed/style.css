@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  color: white;
+  background-color: purple;
+}
+
+.first {
+  height: 100vh;
+  background-color: crimson;
+}
+
+.second {
+  height: 100vh;
+  background-color: yellowgreen;
+}

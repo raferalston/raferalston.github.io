@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Городская экспедиция · Web 15</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/bootstrap-5.3.9/bootstrap.min.css">
+  <link rel="stylesheet" href="expedition.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark" aria-label="Навигация экспедиции">
+    <div class="container">
+      <a class="navbar-brand" href="#expedition">Городская экспедиция</a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#expedition-menu"
+        aria-controls="expedition-menu" aria-expanded="false" aria-label="Открыть или закрыть меню">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="expedition-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#routes">Маршруты</a></li>
+          <li class="nav-item"><a class="nav-link" href="#views">Виды города</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="expedition">
+    <header class="container-fluid expedition-intro py-5">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Городская экспедиция</h1>
+        <p class="lead">Выбери маршрут прогулки и посмотри на знакомый город по-новому.</p>
+        <a class="btn btn-primary" href="#routes">Выбрать маршрут</a>
+      </div>
+    </header>
+
+    <section class="container py-5" id="routes" aria-labelledby="routes-title">
+      <h2 id="routes-title">Маршруты</h2>
+      <p class="alert alert-success">Все маршруты начинаются на центральной площади.</p>
+      <div class="row g-3" id="route-grid">
+        <div class="col-12 col-md-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Старый квартал</h3>
+              <p class="card-text">Найди самую необычную дверь среди старых домов.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Городской сад</h3>
+              <p class="card-text">Проследи, как за поворотом аллеи открывается новый вид.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Набережная</h3>
+              <p class="card-text">Сравни, как один мост выглядит с двух берегов.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container pb-5" id="views" aria-labelledby="views-title">
+      <h2 id="views-title">Виды города</h2>
+      <div class="carousel slide" id="city-views" role="region" aria-label="Карусель видов города">
+        <div class="carousel-inner rounded-3" aria-live="polite">
+          <div class="carousel-item active">
+            <div class="view-panel garden-view">
+              <span class="view-label">Городской сад</span>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="view-panel river-view">
+              <span class="view-label">Набережная</span>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#city-views" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Предыдущий вид</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#city-views" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Следующий вид</span>
+        </button>
+      </div>
+      <button class="btn btn-outline-primary mt-3" type="button"
+        data-bs-toggle="modal" data-bs-target="#walk-tip">Что взять на прогулку?</button>
+    </section>
+  </main>
+
+  <div class="modal fade" id="walk-tip" tabindex="-1" aria-labelledby="walk-tip-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="walk-tip-title">Что взять на прогулку</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-0">Возьми воду и блокнот. Запиши одну деталь, которую раньше не замечал.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container border-top py-3">
+    <a href="first-page.html">Первое подключение Bootstrap</a>
+    <span aria-hidden="true"> · </span>
+    <a href="../homework.html">Самостоятельная работа</a>
+  </footer>
+  <script src="../assets/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+</body>
+</html>

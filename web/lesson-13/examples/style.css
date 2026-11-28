@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+}
+body {
+  margin: 0;
+  color: #173b4a;
+  background: #f5fbfc;
+  font: 18px/1.55 system-ui, sans-serif;
+}
+main, header, footer {
+  width: min(100% - 2rem, 920px);
+  margin: auto;
+}
+header, footer {
+  padding: 2rem 0;
+}
+section, .panel {
+  margin: 2rem 0;
+}
+h1, h2 {
+  line-height: 1.15;
+}
+a {
+  color: #075777;
+}
+button, input {
+  font: inherit;
+}
+button {
+  padding: .6rem 1rem;
+  color: white;
+  background: #075777;
+  border: 0;
+  border-radius: .35rem;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: .65;
+}
+:focus-visible {
+  outline: 3px solid #e67816;
+  outline-offset: 4px;
+}
+.background-demo {
+  min-height: 95vh;
+  padding: 1rem;
+  background-image: url('background.svg');
+  background-position: center;
+  background-size: cover;
+}
+.background-demo--scroll {
+  background-attachment: scroll;
+}
+.background-demo--fixed {
+  background-attachment: fixed;
+}
+.background-demo p {
+  display: inline-block;
+  max-width: 35rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: .4rem;
+}
+.svg-example {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  background: #dff4f7;
+  border: 2px solid #17647e;
+}
+label {
+  display: block;
+  margin: 1rem 0;
+}
+input[type="range"] {
+  display: block;
+  width: min(100%, 20rem);
+}
+.boat {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.is-playing .boat {
+  animation: rocking 2s ease-in-out infinite alternate;
+}
+@keyframes rocking {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .background-demo--fixed {
+    background-attachment: scroll;
+  }
+  .is-playing .boat {
+    animation: none;
+  }
+}
